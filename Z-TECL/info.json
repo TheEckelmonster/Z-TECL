@@ -1,0 +1,17 @@
+{
+	"name": "Z-TECL",
+	"version": "0.1.0",
+	"factorio_version": "2.0",
+	"title": "TheEckelmonster's Core Library - Post",
+	"author": "TheEckelmonster",
+	"description": "Compatibility library for my mods.",
+	"dependencies": [
+        "TheEckelmonster-core-library >= 0.2.0",
+        "(?) all-seeing-satellite",
+        "(?) configurable-nukes",
+        "(?) more-enemies",
+        "(?) NAS_Fork",
+        "(?) NAS_Fork_Tweaks",
+        "(?) polymorphic-ore"
+    ]
+}
