@@ -7,11 +7,22 @@
 	"description": "Compatibility library for my mods.",
 	"dependencies": [
         "TheEckelmonster-core-library >= 0.2.0",
+
+        "(?) age-of-exploration",
+
         "(?) all-seeing-satellite",
         "(?) configurable-nukes",
         "(?) more-enemies",
         "(?) NAS_Fork",
         "(?) NAS_Fork_Tweaks",
-        "(?) polymorphic-ore"
+        "(?) polymorphic-ore",
+
+        "(?) crushing-industry",
+        "(?) cupric-asteroids",
+        "(?) bzlead",
+        "(?) bzsilicon",
+        "(?) bztin",
+        "(?) bztitanium",
+        "(?) bzzirconium"
     ]
 }
